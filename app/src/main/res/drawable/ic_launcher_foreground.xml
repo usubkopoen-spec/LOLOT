@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Huruf "L" orisinal LOLOT: batang tegak + alas -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,30h11v38h25v10h-36z" />
+    <!-- Titik kuning bulat (aksen LOLOT) -->
+    <path
+        android:fillColor="#FFB400"
+        android:pathData="M66,38m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+</vector>

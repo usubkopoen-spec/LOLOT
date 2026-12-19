@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lolot_purple">#FF5B2EFF</color>
+    <color name="lolot_purple_dark">#FF2A1480</color>
+    <color name="lolot_amber">#FFFFB400</color>
+    <color name="lolot_black">#FF000000</color>
+    <color name="lolot_white">#FFFFFFFF</color>
+</resources>

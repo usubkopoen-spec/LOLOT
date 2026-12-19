@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LOLOT</string>
+
+    <!-- Navigasi bawah -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_search">Cari</string>
+    <string name="nav_upload">Unggah</string>
+    <string name="nav_profile">Profil</string>
+    <string name="nav_settings">Pengaturan</string>
+
+    <!-- Tab feed -->
+    <string name="tab_following">Mengikuti</string>
+    <string name="tab_for_you">Untuk Anda</string>
+
+    <!-- Feed -->
+    <string name="like">Suka</string>
+    <string name="comment">Komentar</string>
+    <string name="share">Bagikan</string>
+    <string name="follow">Ikuti</string>
+    <string name="following">Diikuti</string>
+    <string name="feed_empty_following">Belum ada video dari akun yang Anda ikuti. Ikuti kreator di tab Untuk Anda.</string>
+    <string name="feed_empty">Belum ada video.</string>
+    <string name="share_text">Tonton video ini di LOLOT: %1$s</string>
+    <string name="share_chooser">Bagikan lewat</string>
+
+    <!-- Komentar -->
+    <string name="comments_title">Komentar</string>
+    <string name="comments_empty">Belum ada komentar. Jadilah yang pertama!</string>
+    <string name="comment_hint">Tulis komentar…</string>
+    <string name="comment_send">Kirim</string>
+
+    <!-- Cari -->
+    <string name="search_hint">Cari video atau kreator</string>
+    <string name="search_no_result">Tidak ada hasil untuk \"%1$s\"</string>
+    <string name="search_prompt">Ketik untuk mencari video, deskripsi, atau nama kreator.</string>
+
+    <!-- Unggah -->
+    <string name="upload_title">Unggah video</string>
+    <string name="upload_pick">Pilih video dari galeri</string>
+    <string name="upload_change">Ganti video</string>
+    <string name="upload_caption_hint">Tulis deskripsi video</string>
+    <string name="upload_publish">Publikasikan</string>
+    <string name="upload_selected">Video dipilih</string>
+    <string name="upload_none">Belum ada video dipilih</string>
+    <string name="upload_success">Video berhasil diunggah ke akun Anda</string>
+    <string name="upload_failed">Gagal menyimpan video. Coba lagi.</string>
+    <string name="upload_saving">Menyimpan…</string>
+    <string name="upload_local_note">Versi 1.0 menyimpan video di perangkat ini saja. Unggah ke server butuh backend (lihat README).</string>
+
+    <!-- Profil -->
+    <string name="profile_videos">Video</string>
+    <string name="profile_following_count">Mengikuti</string>
+    <string name="profile_likes">Suka</string>
+    <string name="profile_no_videos">Anda belum mengunggah video.</string>
+    <string name="profile_delete">Hapus</string>
+    <string name="profile_delete_confirm_title">Hapus video?</string>
+    <string name="profile_delete_confirm_body">Video ini akan dihapus dari perangkat dan tidak bisa dikembalikan.</string>
+
+    <!-- Pengaturan -->
+    <string name="settings_title">Pengaturan akun</string>
+    <string name="settings_username">Nama pengguna</string>
+    <string name="settings_display_name">Nama tampilan</string>
+    <string name="settings_bio">Bio</string>
+    <string name="settings_save">Simpan perubahan</string>
+    <string name="settings_saved">Perubahan disimpan</string>
+    <string name="settings_autoplay_sound">Putar video dengan suara</string>
+    <string name="settings_reset">Atur ulang data demo</string>
+    <string name="settings_reset_confirm_title">Atur ulang data?</string>
+    <string name="settings_reset_confirm_body">Semua suka, komentar, pengikut, dan video unggahan di perangkat ini akan dihapus.</string>
+    <string name="settings_cancel">Batal</string>
+    <string name="settings_confirm">Ya, atur ulang</string>
+    <string name="settings_about">LOLOT versi %1$s</string>
+    <string name="error_username_invalid">Nama pengguna 3–20 karakter: huruf kecil, angka, titik, atau garis bawah.</string>
+
+    <!-- Umum -->
+    <string name="error_video">Video tidak dapat diputar. Periksa koneksi internet.</string>
+    <string name="back">Kembali</string>
+</resources>
